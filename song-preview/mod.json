@@ -1,0 +1,9 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "vos.song-preview",
+    "name": "Editor Song Preview",
+    "version": "v1.0.0",
+    "developer": "Vos",
+    "description": "Mira la cancion en barras, escuchala y elegi donde empieza, desde el editor."
+}
